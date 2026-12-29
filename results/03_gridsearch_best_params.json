@@ -1,0 +1,15 @@
+{
+  "best_params_full_31": {
+    "estimator__C": 10.0,
+    "estimator__epsilon": 0.01,
+    "estimator__gamma": 0.01
+  },
+  "best_cv_neg_rmse_full_31": -0.10169597899780267,
+  "runtime_sec_full_31": 23.2,
+  "best_params_no_weather_23": {
+    "estimator__C": 50.0,
+    "estimator__epsilon": 0.01,
+    "estimator__gamma": 0.001
+  },
+  "best_cv_neg_rmse_no_weather_23": -0.10626897288638137
+}

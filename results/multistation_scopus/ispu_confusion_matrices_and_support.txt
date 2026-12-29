@@ -1,0 +1,141 @@
+================================================================================
+ISPU TEST-SET SUPPORT COUNTS & FULL CONFUSION MATRICES (MT-SVR + PSO-SBAC)
+================================================================================
+
+--- DKI1 (Support: BAIK=8, SEDANG=112, TIDAK SEHAT=20, Total=140) ---
+[Standard Threshold = 100] Acc=87.14%, MacroF1=75.47%
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                 7            1                 0
+True_SEDANG               4          105                 3
+True_TIDAK SEHAT          0           10                10
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK        8         63.64      87.50  73.68
+     SEDANG      112         90.52      93.75  92.11
+TIDAK SEHAT       20         76.92      50.00  60.61
+
+[OOF-Calibrated Threshold = 99] Acc=88.57%, MacroF1=78.94%
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                 7            1                 0
+True_SEDANG               4          104                 4
+True_TIDAK SEHAT          0            7                13
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK        8         63.64      87.50  73.68
+     SEDANG      112         92.86      92.86  92.86
+TIDAK SEHAT       20         76.47      65.00  70.27
+
+--- DKI2 (Support: BAIK=14, SEDANG=113, TIDAK SEHAT=13, Total=140) ---
+[Standard Threshold = 100] Acc=88.57%, MacroF1=77.46%
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                10            4                 0
+True_SEDANG               6          106                 1
+True_TIDAK SEHAT          0            5                 8
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK       14         62.50      71.43  66.67
+     SEDANG      113         92.17      93.81  92.98
+TIDAK SEHAT       13         88.89      61.54  72.73
+
+[OOF-Calibrated Threshold = 98] Acc=88.57%, MacroF1=78.20%
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                10            4                 0
+True_SEDANG               6          105                 2
+True_TIDAK SEHAT          0            4                 9
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK       14         62.50      71.43  66.67
+     SEDANG      113         92.92      92.92  92.92
+TIDAK SEHAT       13         81.82      69.23  75.00
+
+--- DKI3 (Support: BAIK=6, SEDANG=129, TIDAK SEHAT=5, Total=140) ---
+[Standard Threshold = 100] Acc=92.86%, MacroF1=57.69%
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                 5            1                 0
+True_SEDANG               2          125                 2
+True_TIDAK SEHAT          0            5                 0
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK        6         71.43      83.33  76.92
+     SEDANG      129         95.42      96.90  96.15
+TIDAK SEHAT        5          0.00       0.00   0.00
+
+[OOF-Calibrated Threshold = 95] Acc=92.14%, MacroF1=57.56%
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                 5            1                 0
+True_SEDANG               2          124                 3
+True_TIDAK SEHAT          0            5                 0
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK        6         71.43      83.33  76.92
+     SEDANG      129         95.38      96.12  95.75
+TIDAK SEHAT        5          0.00       0.00   0.00
+
+--- DKI4 (Support: BAIK=18, SEDANG=110, TIDAK SEHAT=12, Total=140) ---
+[Standard Threshold = 100] Acc=92.14%, MacroF1=85.15%
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                18            0                 0
+True_SEDANG               5          103                 2
+True_TIDAK SEHAT          0            4                 8
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK       18         78.26     100.00  87.80
+     SEDANG      110         96.26      93.64  94.93
+TIDAK SEHAT       12         80.00      66.67  72.73
+
+[OOF-Calibrated Threshold = 90] Acc=89.29%, MacroF1=83.69%
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                18            0                 0
+True_SEDANG               5           95                10
+True_TIDAK SEHAT          0            0                12
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK       18         78.26     100.00  87.80
+     SEDANG      110        100.00      86.36  92.68
+TIDAK SEHAT       12         54.55     100.00  70.59
+
+--- DKI5 (Support: BAIK=10, SEDANG=110, TIDAK SEHAT=20, Total=140) ---
+[Standard Threshold = 100] Acc=80.00%, MacroF1=67.08%
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                10            0                 0
+True_SEDANG               7           95                 8
+True_TIDAK SEHAT          0           13                 7
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK       10         58.82     100.00  74.07
+     SEDANG      110         87.96      86.36  87.16
+TIDAK SEHAT       20         46.67      35.00  40.00
+
+[OOF-Calibrated Threshold = 98] Acc=82.14%, MacroF1=71.69%
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                10            0                 0
+True_SEDANG               7           95                 8
+True_TIDAK SEHAT          0           10                10
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK       10         58.82     100.00  74.07
+     SEDANG      110         90.48      86.36  88.37
+TIDAK SEHAT       20         55.56      50.00  52.63
+
+================================================================================
+SUMMARY: TEST-SET SUPPORT COUNTS PER STATION
+================================================================================
+Stasiun  BAIK  SEDANG  TIDAK SEHAT  Total
+   DKI1     8     112           20    140
+   DKI2    14     113           13    140
+   DKI3     6     129            5    140
+   DKI4    18     110           12    140
+   DKI5    10     110           20    140
+
+================================================================================
+POOLED 5-STATION CONFUSION MATRIX (N = 700 STATION-DAYS)
+================================================================================
+[Standard Threshold = 100]
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                50            6                 0
+True_SEDANG              24          534                16
+True_TIDAK SEHAT          0           37                33
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK       56         67.57      89.29  76.92
+     SEDANG      574         92.55      93.03  92.79
+TIDAK SEHAT       70         67.35      47.14  55.46
+
+[OOF-Calibrated Thresholds]
+                  Pred_BAIK  Pred_SEDANG  Pred_TIDAK SEHAT
+True_BAIK                50            6                 0
+True_SEDANG              24          523                27
+True_TIDAK SEHAT          0           26                44
+      Class  Support  Precision(%)  Recall(%)  F1(%)
+       BAIK       56         67.57      89.29  76.92
+     SEDANG      574         94.23      91.11  92.65
+TIDAK SEHAT       70         61.97      62.86  62.41

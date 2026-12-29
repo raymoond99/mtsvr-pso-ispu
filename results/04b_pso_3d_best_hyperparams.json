@@ -1,0 +1,28 @@
+{
+  "wilcoxon_cv_fitness": {
+    "stat": 8.0,
+    "p_value": 0.048828125
+  },
+  "wilcoxon_test_rmse": {
+    "stat": 22.0,
+    "p_value": 0.625
+  },
+  "hyperparameters": {
+    "PSO-STD": {
+      "best_cv_fitness": 0.1038738643994289,
+      "shared_params": {
+        "C": 100.0,
+        "gamma": 0.002637,
+        "epsilon": 0.013644
+      }
+    },
+    "PSO-SBAC": {
+      "best_cv_fitness": 0.10386451214904881,
+      "shared_params": {
+        "C": 100.0,
+        "gamma": 0.002638,
+        "epsilon": 0.013622
+      }
+    }
+  }
+}
